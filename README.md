@@ -277,7 +277,7 @@ Member of **Tuwaiq Club**.
 </picture>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/abdulaziz-al-matrafi-bbb238358/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-linkedin-light.svg"><img src="./assets/contact-linkedin.svg" height="52" alt="LinkedIn"></picture></a>
+<a href="https://www.linkedin.com/in/abdulaziz-al-matrafi/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-linkedin-light.svg"><img src="./assets/contact-linkedin.svg" height="52" alt="LinkedIn"></picture></a>
 <a href="https://x.com/i4zl4"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-x-light.svg"><img src="./assets/contact-x.svg" height="52" alt="X"></picture></a>
 <a href="https://www.instagram.com/i1zln/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-instagram-light.svg"><img src="./assets/contact-instagram.svg" height="52" alt="Instagram"></picture></a>
 <a href="mailto:aziz4zl@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-email-light.svg"><img src="./assets/contact-email.svg" height="52" alt="aziz4zl@outlook.com"></picture></a>
