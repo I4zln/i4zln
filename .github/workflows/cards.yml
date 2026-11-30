@@ -1,0 +1,34 @@
+name: Cards
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/cards.py
+      - .github/workflows/cards.yml
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fonts and tools
+        run: |
+          npm install --no-save @fontsource/eb-garamond@5 @fontsource/jetbrains-mono@5
+          pip install fonttools
+      - name: Generate cards
+        run: python tools/cards.py
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || git commit -m "Generate role and education cards"
+          git push
