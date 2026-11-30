@@ -65,6 +65,22 @@ them scalable, so they can handle a huge number of visitors.
 <br />
 
 <picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/role-pm-tuwaiq-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="./assets/role-pm-tuwaiq-light.svg">
+<img src="./assets/role-pm-tuwaiq.svg" width="100%" alt="Project Manager, Tuwaiq Club, Umm Al-Qura University. Quality of Life Committee. Nov 2026 – Present.">
+</picture>
+
+<br />
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/role-pm-cc-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="./assets/role-pm-cc-light.svg">
+<img src="./assets/role-pm-cc.svg" width="100%" alt="Associate Project Manager, Computer Club (CC), Umm Al-Qura University. TPPM Department. Nov 2026 – Present.">
+</picture>
+
+<br />
+
+<picture>
 <source media="(prefers-color-scheme: dark)" srcset="./assets/role-it-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./assets/role-it-light.svg">
 <img src="./assets/role-it.svg" width="100%" alt="IT Trainee, Ministry of Education, Makkah Region. Development &amp; Transformation Directorate (IT Department). Aug 2024 – Nov 2024.">
@@ -115,9 +131,41 @@ them scalable, so they can handle a huge number of visitors.
 
 **Also**
 
+- **Masar Al-Qimma Camp** · Tuwaiq Club: programming and development track, first
+  cohort. Built MIDAD as my final project.
 - **AI Development Program** · Pathy × IBM eyouth: completed the program and
   built Tarkeeb with IBM Bob.
-- **Event Organizer** · Tuwaiq Club: organized the club's launch ceremony.
+- **Event Organization Manager** · Tuwaiq Club: organized the club's launch ceremony.
+- **3rd place** · Sunna' Al-Mashhad film camp, Tuwaiq Club, with our team film.
+
+<br />
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+<img src="./assets/divider.svg" width="100%" alt="">
+</picture>
+<br />
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/title-education-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="./assets/title-education-light.svg">
+<img src="./assets/title-education.svg" width="100%" alt="Education">
+</picture>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/edu-bsc-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="./assets/edu-bsc-light.svg">
+<img src="./assets/edu-bsc.svg" width="100%" alt="B.Sc. in Software Engineering, Umm Al-Qura University. Member of Tuwaiq Club and the Computer Club. 2025 – 2029.">
+</picture>
+
+<br />
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/edu-diploma-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="./assets/edu-diploma-light.svg">
+<img src="./assets/edu-diploma.svg" width="100%" alt="Programming & Computer Science, Diploma, Umm Al-Qura University. Cooperative training at Makkah Municipality. 2022 – 2025.">
+</picture>
 
 <br />
 
@@ -143,12 +191,11 @@ them scalable, so they can handle a huge number of visitors.
 
 <br />
 
-| Category | Items |
-|---|---|
-| Languages | PHP, JavaScript, Java, SQL |
-| Frameworks / Libraries | React.js, Laravel |
-| Databases | MySQL |
-| Areas | Full-stack web development, Software design, Data structures, System analysis, UI/UX (learning) |
+<p align="center">
+<b>Also working with</b> &nbsp;PostgreSQL · SQLite · Docker · Git &amp; GitHub · Figma
+<br />
+<b>Focus</b> &nbsp;Full-stack web development · Software design · Data structures · System analysis · UI/UX (learning)
+</p>
 
 <br />
 
@@ -166,7 +213,7 @@ them scalable, so they can handle a huge number of visitors.
 <img src="./assets/title-projects.svg" width="100%" alt="Projects">
 </picture>
 
-<a href="https://midad-zcbt.onrender.com">
+<a href="https://i4zln.github.io/midad-farewell/">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="./assets/project-midad-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./assets/project-midad-light.svg">
@@ -174,7 +221,7 @@ them scalable, so they can handle a huge number of visitors.
 </picture>
 </a>
 
-<a href="https://midad-zcbt.onrender.com"><img src="./assets/midad-home.png" width="100%" alt="MIDAD home page" /></a>
+<a href="https://i4zln.github.io/midad-farewell/"><img src="./assets/midad-home.png" width="100%" alt="MIDAD home page" /></a>
 
 <br />
 
@@ -183,8 +230,9 @@ An Arabic quotes and poetry library.
 - Readers share the quotes that stayed with them
 - They can save, comment and follow
 - A Discover feed ranks quotes for each reader
+- Completed its run; a farewell page with the members' leaderboard stays online
 
-**Links:** [Live demo](https://midad-zcbt.onrender.com) · [Code](https://github.com/I4zln/midad)
+**Links:** [Farewell page](https://i4zln.github.io/midad-farewell/) · [Demo video](https://github.com/I4zln/midad#demo) · [Code](https://github.com/I4zln/midad)
 
 <br />
 
@@ -236,29 +284,6 @@ A website for a fictional vegan bakery.
 
 - A menu and the bakery's story
 - Preorders
-
-<br />
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-<img src="./assets/divider.svg" width="100%" alt="">
-</picture>
-
-<br />
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/title-education-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="./assets/title-education-light.svg">
-<img src="./assets/title-education.svg" width="100%" alt="Education">
-</picture>
-
-| Degree | University | Period |
-|:--|:--|:--|
-| **B.Sc. in Software Engineering** | Umm Al-Qura University | 2025 – 2029 |
-| **Diploma in Programming and Computer Science** | Umm Al-Qura University | 2022 – 2025 |
-
-Member of **Tuwaiq Club**.
 
 <br />
 
